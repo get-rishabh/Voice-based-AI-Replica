@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+gTTS
+streamlit-mic-recorder
+SpeechRecognition
+pydub
+
